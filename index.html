@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#16b84e">
+  <title>Allpayapp.net</title>
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Allpayapp logo">
+      <span>Allpayapp.net</span>
+    </div>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="mobile-menu" id="mobileMenu">
+      <button data-category="Trending">Trending</button>
+      <button data-category="All Apps">All Apps</button>
+      <button data-category="Best">Best</button>
+      <button data-category="Ok Pay">Ok Pay</button>
+      <button data-category="Safe">Safe</button>
+      <button data-category="Wallets">Wallets</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="category-row" aria-label="Categories">
+      <button class="category" data-category="Trending">Trending</button>
+      <button class="category" data-category="All Apps">All Apps</button>
+      <button class="category active" data-category="Best">Best</button>
+      <button class="category" data-category="Ok Pay">Ok Pay</button>
+      <button class="category" data-category="Safe">Safe</button>
+      <button class="category" data-category="Wallets">Wallets</button>
+    </section>
+
+    <section class="hero-wrap" aria-label="Featured banners">
+      <div class="hero-slider" id="heroSlider">
+        <img class="hero-slide active" src="assets/banner-safe.jpg" alt="Earn money so easy banner">
+        <img class="hero-slide" src="assets/banner-best.jpg" alt="Allpayapp community banner">
+      </div>
+      <div class="dots" aria-label="Banner controls">
+        <button class="dot active" data-slide="0" aria-label="Show first banner"></button>
+        <button class="dot" data-slide="1" aria-label="Show second banner"></button>
+      </div>
+    </section>
+
+    <section class="search-box">
+      <input id="searchInput" type="search" placeholder="Search apps, bonuses, minimum withdraw..." aria-label="Search apps">
+      <button id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.8"></circle>
+          <path d="M16 16l5 5"></path>
+        </svg>
+      </button>
+    </section>
+
+    <section class="list-heading">
+      <h1>All Pay App List</h1>
+      <div class="heading-line"></div>
+      <p>Choose any app, claim your sign-up bonus and start earning instantly.</p>
+    </section>
+
+    <!-- APP CARDS WILL BE ADDED IN THE NEXT STEP. -->
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
